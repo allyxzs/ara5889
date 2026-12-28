@@ -1,0 +1,7 @@
+name: ara5889
+version: 1.0.0
+description: ARA 5889 Curator Auroras & Sky Phenomena night sky agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
